@@ -64,6 +64,37 @@
           }
         }
       ]
+    },
+    {
+      "id": "vein_miner",
+      "kind": "native-mod",
+      "name": "Vein Miner & Tree Capitator",
+      "summary": "Quebra veios inteiros de minerios (ate 32 blocos) e arvores completas (ate 48 troncos) de uma vez!",
+      "description": "Mod nativo de utilidade para **Goatman Horizon Mobile**.\n\n- **Vein Miner:** quebrar 1 minerio quebra todo o veio conectado (inclusive `deepslate_*_ore` junto!).\n- **Tree Capitator:** quebrar 1 tronco derruba a arvore inteira de uma vez.\n- **Integrado com o Goatman:** quebrar varios blocos de uma vez faz barulho e pode alertar o predador!",
+      "authors": ["cziviani2-dev"],
+      "owners": ["cziviani2-dev"],
+      "license": "MIT",
+      "source": "https://github.com/cziviani2-dev/goatman-horizon-mods",
+      "icon": "https://github.com/cziviani2-dev/goatman-horizon-mods/raw/main/icons/vein_miner.png",
+      "categories": ["utility"],
+      "tags": ["veinminer", "trees", "ores", "mining"],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "published": "2026-12-20",
+          "changelog": "Lancamento inicial: BFS 26-vizinhos para minerios (32) e troncos (48) com comando /veinminer.",
+          "api": "native-1/c666da0ce8ba97d5542e9d321d40f9df10455e29/4b21053b491513f3991272cca1898e39889de06c",
+          "side": "both",
+          "capabilities": ["registries"],
+          "game": "26.4.1",
+          "file": {
+            "name": "vein_miner-0.1.0.hmod",
+            "url": "https://github.com/cziviani2-dev/goatman-horizon-mods/releases/download/vein_miner-0.1.0/vein_miner-0.1.0.hmod",
+            "size": 1241,
+            "sha256": "9b1292523a9fae90ef131cb603e347d182acca8c9439c22fff9a81d941606fc9"
+          }
+        }
+      ]
     }
   ],
   "revoked": []
